@@ -27,7 +27,6 @@ export function ScrollMotion() {
             autoAlpha: 1,
             duration: 0.9,
             ease: 'power2.out',
-            duration: 0.9,
             scrollTrigger: {
               trigger: element,
               start: 'top 98%',
@@ -64,7 +63,8 @@ export function ScrollMotion() {
           {
             clipPath: 'inset(0 0 0 0%)',
             scale: 1,
-            ease: 'none',
+            duration: 1.1,
+            ease: 'power2.out',
             scrollTrigger: {
               trigger: element,
               start: 'top 98%',
@@ -80,7 +80,8 @@ export function ScrollMotion() {
           { scaleX: 0, transformOrigin: 'left center' },
           {
             scaleX: 1,
-            ease: 'none',
+            duration: 1,
+            ease: 'power2.out',
             scrollTrigger: {
               trigger: element,
               start: 'top 98%',

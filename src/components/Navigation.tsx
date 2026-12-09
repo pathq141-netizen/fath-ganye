@@ -21,7 +21,7 @@ export function Navigation() {
       <header className="site-nav">
         <div className="nav-inner">
           <Link href="#home" className="nav-brand" onClick={close} aria-label={`${site.name}, kembali ke atas`}>
-            <span className="brand-mark"><img src="/me.png" alt="" width={40} height={40} /></span>
+            <span className="brand-mark">{/* eslint-disable-next-line @next/next/no-img-element */}<img src="/me.png" alt="" width={40} height={40} /></span>
             <span className="brand-name">ALFATH<br /><small>NURRAHMAN</small></span>
           </Link>
           <nav className="nav-links" aria-label="Navigasi utama">
